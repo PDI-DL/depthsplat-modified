@@ -166,3 +166,6 @@ pretrained
 outputs
 output
 checkpoints
+*.tar.gz
+*.zip
+/re10k_720p_test_subset/
